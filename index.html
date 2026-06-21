@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <!-- Encodage des caractères -->
+    <meta charset="UTF-8">
+
+    <!-- Permet au site de s'adapter aux téléphones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <title>Portfolio | SENOU Josephine</title>
+
+    <!-- Importation de la police Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lien vers le fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- En-tête du site -->
+    <header class="header">
+
+        <!-- Nom ou logo -->
+        <h1 class="logo">SENOU Josephine</h1>
+
+        <!-- Menu de navigation -->
+        <nav>
+            <ul class="menu">
+
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="propos.html">À propos de moi</a></li>
+                <li><a href="projet.html">Mes projets</a></li>
+                <li><a href="competence.html">Mes compétences</a></li>
+                <li><a href="cv.html">Mon CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+        </nav>
+
+
+        <!-- Bouton menu mobile -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+    <!-- Section principale -->
+    <section class="hero">
+
+        <!-- Bloc de texte -->
+        <div class="hero-content">
+
+            <p class="subtitle">Développeuse web et mobile</p>
+
+            <h2>
+                Je transforme des idées en expériences numériques élégantes.
+            </h2>
+
+            <p class="description">
+                Passionnée par le développement web et mobile, je crée des interfaces modernes, responsives et intuitives.
+            </p>
+
+            <!-- Boutons d'action -->
+            <div class="buttons">
+
+                <a href="projet.html" class="btn-primary">Voir mes projets</a>
+
+                <a href="contact.html" class="btn-secondary">Me contacter</a>
+
+            </div>
+
+        </div>
+
+        <!-- Photo de profil -->
+        <div class="hero-image">
+
+            <img src="8a3dfec5-f175-4385-9833-f8c5267df2f1.png" alt="Photo de SENOU Joséphine">
+
+        </div>
+
+    </section>
+
+    
+
+
+    <!-- Script menu hamburger -->
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const nav = document.querySelector("nav");
+        hamburger.addEventListener("click", () => {
+            nav.classList.toggle("open");
+        });
+    </script>
+
+</body>
+
+</html>

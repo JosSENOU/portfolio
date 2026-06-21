@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <!-- Encodage des caractères -->
+    <meta charset="UTF-8">
+
+    <!-- Adaptation aux téléphones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titre de la page -->
+    <title>Mon CV | SENOU Joséphine</title>
+
+    <!-- Police Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- En-tête -->
+    <header class="header">
+
+        <h1 class="logo">SENOU Josephine</h1>
+
+        <nav>
+            <ul class="menu">
+
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="propos.html">À propos de moi</a></li>
+                <li><a href="projet.html">Mes projets</a></li>
+                <li><a href="competence.html">Mes compétences</a></li>
+                <li><a href="cv.html">Mon CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+
+            </ul>
+        </nav>
+
+
+        <!-- Bouton menu mobile -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="cv-page">
+
+        <h2 class="page-title">Mon CV</h2>
+
+        <p class="page-description">
+            Consultez mon parcours académique, mes expériences et mes compétences.
+        </p>
+
+        <!-- Carte principale -->
+        <section class="cv-card">
+
+            <h3>Informations générales</h3>
+
+            <p><strong>Nom :</strong> SENOU Josephine</p>
+
+            <p><strong>Spécialité :</strong> Développement web et mobile</p>
+
+            <p><strong>Localisation :</strong> Cotonou, Bénin</p>
+
+            <p><strong>Email :</strong> votre.email@example.com</p>
+
+            <h3>Formation</h3>
+
+            <p>Licence en informatique</p>
+
+            <h3>Compétences techniques</h3>
+
+            <p>HTML, CSS, PHP, MySQL, Flutter, GitHub</p>
+
+            <h3>Projets réalisés</h3>
+
+            <ul>
+                <li>Site de vente de fleurs</li>
+                <li>AcadPay</li>
+                <li>Application mobile</li>
+                <li>EduNotes (en cours de développement)</li>
+            </ul>
+
+            <!-- Bouton de téléchargement -->
+            <a href="documents/cv-senou-josephine.pdf"
+               class="btn-primary"
+               download>
+
+                Télécharger mon CV
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Script menu hamburger -->
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const nav = document.querySelector("nav");
+        hamburger.addEventListener("click", () => {
+            nav.classList.toggle("open");
+        });
+    </script>
+
+</body>
+
+</html>

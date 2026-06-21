@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <!-- Encodage des caractères -->
+    <meta charset="UTF-8">
+
+    <!-- Adaptation aux téléphones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titre de la page -->
+    <title>Mes compétences | SENOU Joséphine</title>
+
+    <!-- Police Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- En-tête -->
+    <header class="header">
+
+        <h1 class="logo">SENOU Josephine</h1>
+
+        <nav>
+            <ul class="menu">
+
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="propos.html">À propos de moi</a></li>
+                <li><a href="projet.html">Mes projets</a></li>
+                <li><a href="competence.html">Mes compétences</a></li>
+                <li><a href="cv.html">Mon CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+        </nav>
+
+
+        <!-- Bouton menu mobile -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="skills-page">
+
+        <h2 class="page-title">Mes compétences</h2>
+
+        <p class="page-description">
+            Voici les technologies et les outils que j'utilise dans mes projets.
+        </p>
+
+        <section class="skills-grid">
+
+            <!-- Développement web -->
+            <article class="skill-card">
+
+                <h3>Développement web</h3>
+
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>PHP</li>
+                    <li>MySQL</li>
+                </ul>
+
+            </article>
+
+            <!-- Développement mobile -->
+            <article class="skill-card">
+
+                <h3>Développement mobile</h3>
+
+                <ul>
+                    <li>Flutter</li>
+                    <li>Dart</li>
+                </ul>
+
+            </article>
+
+            <!-- Outils -->
+            <article class="skill-card">
+
+                <h3>Outils et technologies</h3>
+
+                <ul>
+                    <li>Visual Studio Code</li>
+                    <li>Git</li>
+                    <li>GitHub</li>
+                    <li>Figma</li>
+                </ul>
+
+            </article>
+
+            <!-- Compétences personnelles -->
+            <article class="skill-card">
+
+                <h3>Compétences personnelles</h3>
+
+                <ul>
+                    <li>Esprit d'équipe</li>
+                    <li>Organisation</li>
+                    <li>Curiosité</li>
+                    <li>Résolution de problèmes</li>
+                </ul>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- Script menu hamburger -->
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const nav = document.querySelector("nav");
+        hamburger.addEventListener("click", () => {
+            nav.classList.toggle("open");
+        });
+    </script>
+
+</body>
+
+</html>

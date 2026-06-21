@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <!-- Encodage des caractères -->
+    <meta charset="UTF-8">
+
+    <!-- Permet au site de s'adapter aux téléphones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <title>Mes projets | SENOU Joséphine</title>
+
+    <!-- Importation de la police Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lien vers le fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- En-tête -->
+    <header class="header">
+
+        <!-- Nom ou logo -->
+        <h1 class="logo">SENOU Josephine</h1>
+
+        <!-- Menu de navigation -->
+        <nav>
+            <ul class="menu">
+
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="propos.html">À propos de moi</a></li>
+                <li><a href="projet.html">Mes projets</a></li>
+                <li><a href="competence.html">Mes compétences</a></li>
+                <li><a href="cv.html">Mon CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+        </nav>
+
+
+        <!-- Bouton menu mobile -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="projects-page">
+
+        <!-- Titre de la page -->
+        <h2 class="page-title">Mes projets</h2>
+
+        <!-- Description -->
+        <p class="page-description">
+            Découvrez quelques projets web et mobiles que j'ai réalisés ou que je développe actuellement.
+        </p>
+
+        <!-- Grille des projets -->
+        <section class="projects-grid">
+
+            <!-- Projet 1 -->
+            <article class="project-card">
+
+                <img src="fleur.png" alt="Site de vente de fleurs">
+
+                <div class="project-content">
+
+                    <h3>Fashion Experts</h3>
+
+                    <p>
+                        Création d'un site web moderne permettant de présenter et vendre des compositions florales.
+                    </p>
+
+                    <p class="technologies">
+                        HTML • CSS • PHP
+                    </p>
+
+                    <a href="#" class="btn-primary">
+                        Voir le projet
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Projet 2 -->
+            <article class="project-card">
+
+                <img src="images/projet-mobile.jpg" alt="Application mobile">
+
+                <div class="project-content">
+
+                    <h3>Application mobile</h3>
+
+                    <p>
+                        Développement d'une application mobile connectée à une base de données.
+                    </p>
+
+                    <p class="technologies">
+                        Flutter • PHP • MySQL
+                    </p>
+
+                    <a href="#" class="btn-primary">
+                        Voir le projet
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Projet 3 -->
+            <article class="project-card">
+
+                <img src="acadpay.png" alt="AcadPay">
+
+                <div class="project-content">
+
+                    <h3>AcadPay</h3>
+
+                    <p>
+                        Plateforme de gestion des paiements scolaires permettant aux parents et aux élèves d'effectuer leurs paiements en ligne.
+                    </p>
+
+                    <p class="technologies">
+                        HTML • CSS • PHP • MySQL
+                    </p>
+
+                    <a href="#" class="btn-primary">
+                        Voir le projet
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- Projet 4 -->
+            <article class="project-card">
+
+                <img src="edunote.png" alt="Plateforme de consultation des notes">
+
+                <div class="project-content">
+
+                    <h3>EduNotes</h3>
+
+                    <p>
+                        Application web en cours de développement permettant aux élèves de consulter leurs notes à la fin de chaque semestre et en fin d'année scolaire.
+                    </p>
+
+                    <p class="technologies">
+                        HTML • CSS • PHP • MySQL
+                    </p>
+
+                    <a href="#" class="btn-primary">
+                        Projet en cours
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- Script menu hamburger -->
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const nav = document.querySelector("nav");
+        hamburger.addEventListener("click", () => {
+            nav.classList.toggle("open");
+        });
+    </script>
+
+</body>
+
+</html>
